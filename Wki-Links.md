@@ -7,3 +7,38 @@
 [Forestry: Community Edition](https://modrinth.com/mod/forestry-community-edition?utm_source=chatgpt.com)
 [CC: Tweaked](https://modrinth.com/mod/cc-tweaked?utm_source=chatgpt.com)
 [Ad Astra](https://modrinth.com/mod/ad-astra?version=1.20.1&utm_source=chatgpt.com)
+
+# Main Mods
+
+Tekkit Classic: Born Again is built around several major technology
+and automation mods. These mods are designed to be used independently
+or combined together into larger factories.
+
+## Technology & Automation
+
+### Create
+Mechanical power, contraptions and automation.
+
+### BuildCraft Community Edition
+Pipes, engines, quarries and classic BuildCraft automation.
+
+### IC2 Classic
+EU power generation, machines, ore processing and nuclear technology.
+
+### ProjectE
+EMC-based transmutation and Equivalent Exchange gameplay.
+
+### Project Red
+Redstone wiring, logic gates, machines and RedPower-inspired technology.
+
+### Applied Energistics 2
+Digital storage networks and automated crafting.
+
+### Forestry: Community Edition
+Automated farming, bees, genetics and renewable resources.
+
+### CC: Tweaked
+Programmable computers and turtles.
+
+### Ad Astra
+Space exploration, rockets, planets and space technology.
