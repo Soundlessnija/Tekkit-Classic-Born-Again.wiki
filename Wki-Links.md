@@ -16,29 +16,29 @@ or combined together into larger factories.
 
 ## Technology & Automation
 
-### Create
+### [Create](https://modrinth.com/mod/create?utm_source=chatgpt.com)
 Mechanical power, contraptions and automation.
 
-### BuildCraft Community Edition
+### [BuildCraft Community Edition](https://modrinth.com/mod/buildcraft-community-edition?utm_source=chatgpt.com)
 Pipes, engines, quarries and classic BuildCraft automation.
 
-### IC2 Classic
+### [IC2 Classic](https://www.curseforge.com/minecraft/mc-mods/ic2-classic?utm_source=chatgpt.com)
 EU power generation, machines, ore processing and nuclear technology.
 
-### ProjectE
+### [ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte?utm_source=chatgpt.com)
 EMC-based transmutation and Equivalent Exchange gameplay.
 
-### Project Red
+### [Project Red](https://modrinth.com/mod/project-red-core?utm_source=chatgpt.com)
 Redstone wiring, logic gates, machines and RedPower-inspired technology.
 
-### Applied Energistics 2
+### [Applied Energistics 2](https://modrinth.com/mod/ae2?utm_source=chatgpt.com)
 Digital storage networks and automated crafting.
 
-### Forestry: Community Edition
+### [Forestry: Community Edition](https://modrinth.com/mod/forestry-community-edition?utm_source=chatgpt.com)
 Automated farming, bees, genetics and renewable resources.
 
-### CC: Tweaked
+### [CC: Tweaked](https://modrinth.com/mod/cc-tweaked?utm_source=chatgpt.com)
 Programmable computers and turtles.
 
-### Ad Astra
+### [Ad Astra](https://modrinth.com/mod/ad-astra?version=1.20.1&utm_source=chatgpt.com)
 Space exploration, rockets, planets and space technology.
