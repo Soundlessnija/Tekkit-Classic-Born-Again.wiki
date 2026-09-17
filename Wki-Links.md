@@ -1,12 +1,13 @@
-[Create](https://modrinth.com/mod/create?utm_source=chatgpt.com)
-[BuildCraft Community Edition](https://modrinth.com/mod/buildcraft-community-edition?utm_source=chatgpt.com)
-[IC2 Classic](https://www.curseforge.com/minecraft/mc-mods/ic2-classic?utm_source=chatgpt.com)
-[ProjectE](https://www.curseforge.com/minecraft/mc-mods/projecte?utm_source=chatgpt.com)
-[Project Red](https://modrinth.com/mod/project-red-core?utm_source=chatgpt.com)
-[Applied Energistics 2](https://modrinth.com/mod/ae2?utm_source=chatgpt.com)
-[Forestry: Community Edition](https://modrinth.com/mod/forestry-community-edition?utm_source=chatgpt.com)
-[CC: Tweaked](https://modrinth.com/mod/cc-tweaked?utm_source=chatgpt.com)
-[Ad Astra](https://modrinth.com/mod/ad-astra?version=1.20.1&utm_source=chatgpt.com)
+[Create](https://create.fandom.com/wiki/Create_Mod_Wiki)
+[BuildCraft Community Edition](https://minecraftbuildcraft.fandom.com/wiki/Minecraft_Buildcraft_Wiki)
+[IC2 Classic](https://wiki.industrial-craft.net/index.php?title=Main_Page)
+[ProjectE](https://ftb.fandom.com/wiki/Getting_Started_(ProjectE))
+[Project Red](https://project-red.fandom.com/wiki/PROJECT_R.E.D.)
+[Applied Energistics 2](https://appliedenergistics.org/)
+[Forestry: Community Edition](https://feed-the-beast.fandom.com/wiki/Forestry)
+[CC: Tweaked](https://tweaked.cc/)
+[Ad Astra](https://ad-astra-mod.fandom.com/wiki/Ad_Astra_Mod_Wiki)
+[Little Logistics](https://littlelogistics.murad.dev/guide-legacy.html)
 
 # Main Mods
 
@@ -31,7 +32,7 @@ EMC-based transmutation and Equivalent Exchange gameplay.
 ### [Project Red](https://project-red.fandom.com/wiki/PROJECT_R.E.D.)
 Redstone wiring, logic gates, machines and RedPower-inspired technology.
 
-### [Applied Energistics 2](https://modrinth.com/mod/ae2?utm_source=chatgpt.com)
+### [Applied Energistics 2](https://appliedenergistics.org/)
 Digital storage networks and automated crafting.
 
 ### [Forestry: Community Edition](https://feed-the-beast.fandom.com/wiki/Forestry)
@@ -42,3 +43,6 @@ Programmable computers and turtles.
 
 ### [Ad Astra](https://ad-astra-mod.fandom.com/wiki/Ad_Astra_Mod_Wiki)
 Space exploration, rockets, planets and space technology.
+
+### [Little Logistics](https://littlelogistics.murad.dev/guide-legacy.html)
+Train Tug Logistics 
